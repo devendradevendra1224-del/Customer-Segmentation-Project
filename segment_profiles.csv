@@ -1,0 +1,5 @@
+Segment,Age,AnnualIncome,Orders,TotalSpend,RecencyDays,Customers,TopCategory,TopGender
+0,53.0,904566.5,5.0,29865.0,61.5,138,Books,Male
+1,24.0,344817.5,6.0,8158.0,31.0,154,Electronics,Female
+2,32.0,604016.5,2.0,4159.0,201.0,156,Home,Male
+3,39.0,1188367.5,22.0,89268.0,15.0,152,Fashion,Female
